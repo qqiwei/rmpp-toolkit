@@ -1,0 +1,12 @@
+.DS_Store
+target/
+# local-only cargo config (machine-specific target-dir)
+**/.cargo/config.toml
+dist/
+*.pass
+.env
+
+# Python (rmpp-cn)
+.build/
+__pycache__/
+*.pyc
